@@ -430,6 +430,8 @@ def layout(p, prefix):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2f4f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0f1c" media="(prefers-color-scheme: dark)">
 <title>{title}</title>
 <meta name="description" content="{p["desc_zh"]} {p["desc_en"]}">
 <link rel="canonical" href="{url}">
@@ -446,7 +448,7 @@ def layout(p, prefix):
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="{prefix or './'}">🧮 {Z("台灣生活<span>計算機</span>", "Taiwan Life <span>Calculators</span>")}</a>
-  <button class="lang-toggle" type="button" aria-label="Switch language">{Z("English", "中文")}</button>
+  <button class="lang-toggle" type="button" aria-label="切換語言 Switch language"><span class="seg-zh">中</span><span class="seg-en">EN</span></button>
 </div></header>
 <div class="wrap">
 <nav class="tools">{nav}</nav>
