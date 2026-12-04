@@ -53,7 +53,7 @@ page(
   <div class="result" id="yearResult"></div>
 </div>
 <div class="card">
-  <h2 style="margin-top:0;font-size:1.15rem">{Z("出生年月日算年齡", "Age from date of birth")}</h2>
+  <h2>{Z("出生年月日算年齡", "Age from date of birth")}</h2>
   <div class="grid">
     <div><label for="dob">{Z("出生日期（西元）", "Date of birth")}</label><input id="dob" type="date"></div>
     <div><label for="on">{Z("計算日期", "As of date")}</label><input id="on" type="date"></div>
@@ -61,7 +61,7 @@ page(
   <div class="result" id="ageResult"></div>
 </div>
 <div class="card">
-  <h2 style="margin-top:0;font-size:1.15rem">{Z("民國年對照表", "Conversion table")}</h2>
+  <h2>{Z("民國年對照表", "Conversion table")}</h2>
   <div class="table-scroll"><table id="table"><thead><tr><th>{Z("民國", "ROC")}</th><th>{Z("西元", "AD")}</th><th>{Z("生肖", "Zodiac")}</th></tr></thead><tbody></tbody></table></div>
 </div>
 <div class="card explain">
@@ -133,7 +133,7 @@ page(
   </div>
 </div>
 <div class="card">
-  <h2 style="margin-top:0;font-size:1.15rem">{Z("單價換算", "Price per area")}</h2>
+  <h2>{Z("單價換算", "Price per area")}</h2>
   <div class="grid">
     <div><label for="ppp">{Z("每坪單價（萬元）", "Price per ping (NT$10,000)")}</label><input id="ppp" type="number" inputmode="decimal" step="any" value="60"></div>
   </div>
@@ -241,7 +241,7 @@ page(
   <div class="result" id="result"></div>
 </div>
 <div class="card">
-  <h2 style="margin-top:0;font-size:1.15rem">{Z("特休天數對照表", "Leave by length of service")}</h2>
+  <h2>{Z("特休天數對照表", "Leave by length of service")}</h2>
   <table><thead><tr><th>{Z("年資", "Service")}</th><th>{Z("特休天數", "Days")}</th></tr></thead><tbody id="table"></tbody></table>
 </div>
 <div class="card explain">
@@ -407,12 +407,12 @@ def layout(p, prefix):
     )
     support = (
         f'<div class="card support">{Z("這個工具對你有幫助嗎？請我喝杯咖啡，支持網站持續更新。", "Found this useful? Buy me a coffee to keep the site running.", "p")}'
-        f'<a class="kofi" href="https://ko-fi.com/{CONFIG["kofi"]}" rel="noopener" target="_blank">☕ Ko-fi</a></div>'
+        f'<a class="kofi" href="https://ko-fi.com/{CONFIG["kofi"]}" rel="noopener" target="_blank">Ko-fi</a></div>'
         if CONFIG["kofi"] else ""
     )
     bmc = (
         f'<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" '
-        f'data-id="{CONFIG["bmc_id"]}" data-description="Support me on Buy me a coffee!" data-message="" '
+        f'data-id="{CONFIG["bmc_id"]}" data-description="Support this site on Buy Me a Coffee" data-message="" '
         f'data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script>'
         if CONFIG["bmc_id"] else ""
     )
@@ -439,7 +439,7 @@ def layout(p, prefix):
 <meta property="og:description" content="{p["desc_zh"]}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect fill=%22%232f5bea%22 width=%2224%22 height=%2224%22 rx=%226%22/><path d=%22M7 10h10M7 14h10%22 stroke=%22%23fff%22 stroke-width=%222%22 stroke-linecap=%22round%22/></svg>">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <script src="{prefix}assets/site.js"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -447,7 +447,7 @@ def layout(p, prefix):
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="{prefix or './'}">🧮 {Z("台灣生活<span>計算機</span>", "Taiwan Life <span>Calculators</span>")}</a>
+  <a class="brand" href="{prefix or './'}"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6"/><path d="M7 10h10M7 14h10" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>{Z("台灣生活<span>計算機</span>", "Taiwan Life <span>Calculators</span>")}</a>
   <button class="lang-toggle" type="button" aria-label="切換語言 Switch language"><span class="seg-zh">中</span><span class="seg-en">EN</span></button>
 </div></header>
 <div class="wrap">
