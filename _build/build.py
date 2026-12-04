@@ -459,7 +459,7 @@ def layout(p, prefix):
 </main>
 </div>
 <footer class="site"><div class="wrap">
-  <a href="{prefix}about/">{Z("關於本站", "About")}</a> · <a href="{prefix}privacy/">{Z("隱私權政策", "Privacy")}</a>
+  <a href="{prefix}about/">{Z("關於本站", "About")}</a> · <a href="{prefix}privacy/">{Z("隱私權政策", "Privacy")}</a> · <a href="https://someone7414.github.io/japan-trip-planner/">{Z("日本旅遊預算規劃", "Japan Trip Planner")}</a>
   <p>{Z("計算結果僅供參考，不構成法律或財務建議。", "Results are for reference only and are not legal or financial advice.")}</p>
 </div></footer>
 {"<script>" + p["script"] + "</script>" if p["script"] else ""}
